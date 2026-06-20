@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#0b0e12"/>
+  <circle cx="600" cy="410" r="254" fill="#a9d5d1" opacity=".18"/>
+  <path d="M406 602c24-108 92-165 204-172 116 8 184 65 204 172v130H406V602z" fill="#1f282c"/>
+  <circle cx="610" cy="336" r="146" fill="#d1b293"/>
+  <path d="M474 322c24-102 94-153 208-132 62 12 111 57 146 136-106-48-224-49-354-4z" fill="#15100e"/>
+  <circle cx="562" cy="342" r="10" fill="#111"/>
+  <circle cx="662" cy="342" r="10" fill="#111"/>
+  <path d="M556 414c44 26 88 26 132 0" fill="none" stroke="#111" stroke-width="14"/>
+  <path d="M250 208h180M770 680h180M278 244h110M798 716h110" stroke="#f4f6f8" stroke-opacity=".32" stroke-width="2"/>
+  <text x="268" y="814" fill="#f4f6f8" font-size="44" font-family="Arial">ORIGINAL IP CHARACTER</text>
+</svg>

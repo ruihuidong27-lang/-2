@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#11171b"/><stop offset="1" stop-color="#2b2119"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <rect x="208" y="158" width="784" height="540" fill="#e8e3d4"/>
+  <rect x="274" y="220" width="652" height="416" fill="#14191d"/>
+  <path d="M348 306h504v88H348z" fill="#a9d5d1"/>
+  <path d="M348 440h218v126H348zM608 440h244v126H608z" fill="#d09b68"/>
+  <path d="M236 724h728" stroke="#f4f6f8" stroke-opacity=".32" stroke-width="2"/>
+  <text x="274" y="775" fill="#f4f6f8" font-size="42" font-family="Arial">CASCO GIFT SYSTEM</text>
+</svg>

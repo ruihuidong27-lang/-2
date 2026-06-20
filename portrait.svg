@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125" role="img" aria-label="abstract designer portrait">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1e2a2d"/>
+      <stop offset=".48" stop-color="#0f1317"/>
+      <stop offset="1" stop-color="#2a211b"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d7c2aa"/>
+      <stop offset="1" stop-color="#8c6c55"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1125" fill="url(#bg)"/>
+  <path d="M0 168h900v92H0z" fill="#76a8a3" opacity=".12"/>
+  <path d="M0 788h900v76H0z" fill="#c59663" opacity=".12"/>
+  <path d="M172 898c42-154 139-239 291-254 164 17 260 101 287 254v227H172V898z" fill="#151b20"/>
+  <path d="M277 1117c32-126 83-214 153-264h73c70 50 121 138 153 264H277z" fill="#20282d"/>
+  <ellipse cx="463" cy="396" rx="164" ry="188" fill="url(#skin)"/>
+  <path d="M302 383c9-138 91-221 212-208 110 12 169 98 153 227-66-82-170-95-365-19z" fill="#14100e"/>
+  <path d="M320 449c45 28 103 39 172 32 61-6 108-27 141-64-13 123-67 185-161 186-86 1-137-51-152-154z" fill="#c8aa90" opacity=".34"/>
+  <rect x="226" y="742" width="474" height="46" fill="#a9d5d1" opacity=".78"/>
+  <path d="M135 230h172M593 812h172M158 262h92M631 847h92" stroke="#eef4f2" stroke-opacity=".32" stroke-width="2"/>
+</svg>

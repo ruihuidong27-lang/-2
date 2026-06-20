@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#111417"/>
+  <rect x="132" y="126" width="936" height="648" fill="#f2f3ee"/>
+  <rect x="188" y="188" width="386" height="236" fill="#143b35"/>
+  <rect x="626" y="188" width="386" height="236" fill="#d6804f"/>
+  <rect x="188" y="476" width="824" height="82" fill="#151b20"/>
+  <rect x="188" y="606" width="520" height="42" fill="#151b20" opacity=".78"/>
+  <circle cx="808" cy="636" r="82" fill="#a9d5d1"/>
+  <circle cx="778" cy="616" r="8" fill="#101317"/>
+  <circle cx="838" cy="616" r="8" fill="#101317"/>
+  <path d="M764 656c38 28 78 28 120 0" fill="none" stroke="#101317" stroke-width="12"/>
+  <text x="188" y="824" fill="#f4f6f8" font-size="42" font-family="Arial">PINGAN VISUAL CONTENT</text>
+</svg>

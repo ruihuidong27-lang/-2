@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#08090b"/>
+  <circle cx="860" cy="240" r="210" fill="#a9d5d1" opacity=".2"/>
+  <rect x="170" y="150" width="330" height="600" rx="165" fill="#1f2629"/>
+  <rect x="240" y="210" width="190" height="480" rx="95" fill="#0c0f11" stroke="#e0c07c" stroke-width="18"/>
+  <path d="M604 270h346M604 350h238M604 430h298M604 560h410" stroke="#f4f6f8" stroke-opacity=".62" stroke-width="22"/>
+  <path d="M604 650h196" stroke="#d09b68" stroke-width="30"/>
+  <text x="170" y="816" fill="#f4f6f8" font-size="44" font-family="Arial">NANFU BLACK SERIES</text>
+</svg>

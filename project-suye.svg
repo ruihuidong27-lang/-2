@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1112"/>
+      <stop offset=".54" stop-color="#1f342f"/>
+      <stop offset="1" stop-color="#0c0e10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <path d="M120 634 366 344l180 202 158-264 376 352H120z" fill="#dfe5d8"/>
+  <path d="M120 634 366 344l92 104-160 186H120z" fill="#8db4a0"/>
+  <path d="M704 282 1080 634H568z" fill="#26312b"/>
+  <path d="M190 184h820v94H190z" fill="#111719"/>
+  <path d="M226 230h320M226 702h748" stroke="#f4f6f8" stroke-opacity=".55" stroke-width="18"/>
+  <text x="190" y="794" fill="#f4f6f8" font-size="46" font-family="Arial">SUYE OUTDOOR IDENTITY</text>
+</svg>

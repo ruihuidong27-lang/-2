@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="900" viewBox="0 0 1060 900" role="img" aria-label="company IP mascot">
+  <defs>
+    <radialGradient id="bodyGloss" cx="48%" cy="26%" r="72%">
+      <stop offset="0" stop-color="#1c2225"/>
+      <stop offset=".18" stop-color="#050607"/>
+      <stop offset=".62" stop-color="#000000"/>
+      <stop offset="1" stop-color="#111719"/>
+    </radialGradient>
+    <linearGradient id="purple" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#a879ff"/>
+      <stop offset=".52" stop-color="#6730d8"/>
+      <stop offset="1" stop-color="#3b1896"/>
+    </linearGradient>
+    <linearGradient id="edgeLight" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#8a4cff" stop-opacity=".34"/>
+      <stop offset=".62" stop-color="#ffffff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#ff9b62" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
+      <stop offset=".22" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="548" cy="742" rx="244" ry="48" fill="#000" opacity=".68"/>
+  <ellipse cx="548" cy="746" rx="164" ry="24" fill="#21113e" opacity=".32" filter="url(#blur)"/>
+
+  <path d="M385 592c0 0-66-34-86-94-28-83-4-173 50-211 34-128 124-210 232-210s198 82 232 210c54 38 78 128 50 211-20 60-86 94-86 94-45 54-108 82-196 82s-151-28-196-82z" fill="#000"/>
+  <path d="M385 592c0 0-66-34-86-94-28-83-4-173 50-211 34-128 124-210 232-210s198 82 232 210c54 38 78 128 50 211-20 60-86 94-86 94-45 54-108 82-196 82s-151-28-196-82z" fill="url(#bodyGloss)"/>
+
+  <path d="M349 288c34-128 124-210 232-210s198 82 232 210c-48-76-130-122-232-122s-184 46-232 122z" fill="url(#shine)" opacity=".38"/>
+  <path d="M386 220c48-64 116-98 195-98 76 0 142 32 190 92-110-44-238-42-385 6z" fill="#ffffff" opacity=".08"/>
+  <path d="M778 260c48 40 78 100 88 178" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="22" stroke-linecap="round"/>
+  <path d="M806 352c18 34 23 76 14 126" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="30" stroke-linecap="round"/>
+
+  <path d="M343 301c-45 44-58 136-28 206 14 34 38 58 70 72-62-36-88-96-78-180 5-43 17-75 36-98z" fill="#000" opacity=".88"/>
+  <path d="M819 301c45 44 58 136 28 206-14 34-38 58-70 72 62-36 88-96 78-180-5-43-17-75-36-98z" fill="#000" opacity=".88"/>
+
+  <path d="M453 642h76v92c0 42-32 76-70 76s-70-34-70-76v-66c0-14 8-26 22-26h42z" fill="#000"/>
+  <path d="M633 642h-76v92c0 42 32 76 70 76s70-34 70-76v-66c0-14-8-26-22-26h-42z" fill="#000"/>
+  <path d="M416 650c22 12 58 14 96 2M650 652c-38 12-74 10-96-2" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="6" stroke-linecap="round"/>
+
+  <rect x="502" y="274" width="48" height="8" rx="2" fill="url(#purple)"/>
+  <rect x="596" y="274" width="48" height="8" rx="2" fill="url(#purple)"/>
+  <path d="M508 275h34M602 275h34" stroke="#d8c0ff" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+
+  <path d="M572 312h28l-14 52z" fill="#ffffff"/>
+  <path d="M579 318h14l-7 31z" fill="#f4f4f2" opacity=".8"/>
+
+  <path d="M548 78c-2-58 42-98 100-96 38 1 72 18 96 48" fill="none" stroke="#000" stroke-width="34" stroke-linecap="round"/>
+  <path d="M552 72c0-48 38-82 92-80 34 1 62 14 84 40" fill="none" stroke="url(#purple)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M570 68c4-30 30-50 72-49 24 1 45 9 61 25" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="585" cy="169" rx="66" ry="11" fill="#050407" opacity=".94"/>
+  <ellipse cx="585" cy="166" rx="54" ry="7" fill="url(#purple)" opacity=".75"/>
+
+  <path d="M353 300c34-132 124-216 228-216s194 84 228 216" fill="none" stroke="url(#edgeLight)" stroke-width="5" opacity=".85"/>
+  <path d="M334 652h172M654 652h166M408 214h116M650 214h144" stroke="#8d42ff" stroke-opacity=".24" stroke-width="5" filter="url(#blur)"/>
+</svg>
